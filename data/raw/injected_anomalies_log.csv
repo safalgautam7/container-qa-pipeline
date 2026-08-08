@@ -1,0 +1,303 @@
+shipment_id,batch,anomaly_type,description
+SHP0000003,batch_001,bad_port_code,'origin_port' set to unresolvable port code ZZUNK
+SHP0000012,batch_001,time_travel,actual_arrival precedes departure_date
+SHP0000054,batch_001,time_travel,actual_arrival precedes departure_date
+SHP0000060,batch_001,time_travel,actual_arrival precedes departure_date
+SHP0000066,batch_001,transit_outlier,transit time exceeds 120 days (likely bad timestamp)
+SHP0000104,batch_001,transit_outlier,transit time exceeds 120 days (likely bad timestamp)
+SHP0000106,batch_001,malformed_date,departure_date sent in MM/DD/YYYY instead of ISO format
+SHP0000138,batch_001,time_travel,actual_arrival precedes departure_date
+SHP0000170,batch_001,bad_port_code,'origin_port' set to unresolvable port code ZZUNK
+SHP0000211,batch_001,bad_port_code,'destination_port' set to unresolvable port code ZZUNK
+SHP0000234,batch_001,transit_outlier,transit time exceeds 120 days (likely bad timestamp)
+SHP0000244,batch_001,malformed_date,departure_date sent in MM/DD/YYYY instead of ISO format
+SHP0000264,batch_001,bad_port_code,'destination_port' set to unresolvable port code ZZUNK
+SHP0000269,batch_001,null_critical_field,blanked required field 'departure_date'
+SHP0000275,batch_001,malformed_date,departure_date sent in MM/DD/YYYY instead of ISO format
+SHP0000278,batch_001,transit_outlier,transit time exceeds 120 days (likely bad timestamp)
+SHP0000298,batch_001,null_critical_field,blanked required field 'destination_port'
+SHP0000327,batch_001,bad_port_code,'destination_port' set to unresolvable port code ZZUNK
+SHP0000330,batch_001,transit_outlier,transit time exceeds 120 days (likely bad timestamp)
+SHP0000362,batch_001,malformed_date,departure_date sent in MM/DD/YYYY instead of ISO format
+SHP0000375,batch_001,time_travel,actual_arrival precedes departure_date
+SHP0000412,batch_001,transit_outlier,transit time exceeds 120 days (likely bad timestamp)
+SHP0000417,batch_001,transit_outlier,transit time exceeds 120 days (likely bad timestamp)
+SHP0000420,batch_001,null_critical_field,blanked required field 'departure_date'
+SHP0000426,batch_001,null_critical_field,blanked required field 'carrier'
+SHP0000447,batch_001,bad_port_code,'destination_port' set to unresolvable port code ZZUNK
+SHP0000448,batch_001,time_travel,actual_arrival precedes departure_date
+SHP0000465,batch_001,malformed_date,departure_date sent in MM/DD/YYYY instead of ISO format
+SHP0000470,batch_001,bad_port_code,'destination_port' set to unresolvable port code ZZUNK
+SHP0000477,batch_001,bad_port_code,'origin_port' set to unresolvable port code ZZUNK
+SHP0000484,batch_001,bad_port_code,'destination_port' set to unresolvable port code ZZUNK
+SHP0000017,batch_001,duplicate_row,duplicate shipment_id within batch
+SHP0000061,batch_001,duplicate_row,duplicate shipment_id within batch
+SHP0000500,batch_001,duplicate_row,duplicate shipment_id within batch
+SHP0000176,batch_001,duplicate_row,duplicate shipment_id within batch
+SHP0000178,batch_001,duplicate_row,duplicate shipment_id within batch
+SHP0000248,batch_001,duplicate_row,duplicate shipment_id within batch
+SHP0000315,batch_001,duplicate_row,duplicate shipment_id within batch
+SHP0000308,batch_001,duplicate_row,duplicate shipment_id within batch
+SHP0000280,batch_001,duplicate_row,duplicate shipment_id within batch
+SHP0000003,batch_001,duplicate_row,duplicate shipment_id within batch
+SHP0000505,batch_002,time_travel,actual_arrival precedes departure_date
+SHP0000507,batch_002,null_critical_field,blanked required field 'carrier'
+SHP0000534,batch_002,malformed_date,departure_date sent in MM/DD/YYYY instead of ISO format
+SHP0000537,batch_002,bad_port_code,'destination_port' set to unresolvable port code ZZUNK
+SHP0000538,batch_002,transit_outlier,transit time exceeds 120 days (likely bad timestamp)
+SHP0000555,batch_002,bad_port_code,'destination_port' set to unresolvable port code ZZUNK
+SHP0000567,batch_002,transit_outlier,transit time exceeds 120 days (likely bad timestamp)
+SHP0000595,batch_002,time_travel,actual_arrival precedes departure_date
+SHP0000597,batch_002,bad_port_code,'origin_port' set to unresolvable port code ZZUNK
+SHP0000598,batch_002,time_travel,actual_arrival precedes departure_date
+SHP0000624,batch_002,bad_port_code,'destination_port' set to unresolvable port code ZZUNK
+SHP0000625,batch_002,malformed_date,departure_date sent in MM/DD/YYYY instead of ISO format
+SHP0000630,batch_002,null_critical_field,blanked required field 'destination_port'
+SHP0000650,batch_002,bad_port_code,'destination_port' set to unresolvable port code ZZUNK
+SHP0000655,batch_002,malformed_date,departure_date sent in MM/DD/YYYY instead of ISO format
+SHP0000662,batch_002,bad_port_code,'destination_port' set to unresolvable port code ZZUNK
+SHP0000666,batch_002,null_critical_field,blanked required field 'carrier'
+SHP0000696,batch_002,bad_port_code,'destination_port' set to unresolvable port code ZZUNK
+SHP0000701,batch_002,bad_port_code,'origin_port' set to unresolvable port code ZZUNK
+SHP0000702,batch_002,null_critical_field,blanked required field 'departure_date'
+SHP0000711,batch_002,time_travel,actual_arrival precedes departure_date
+SHP0000725,batch_002,null_critical_field,blanked required field 'destination_port'
+SHP0000726,batch_002,bad_port_code,'origin_port' set to unresolvable port code ZZUNK
+SHP0000732,batch_002,null_critical_field,blanked required field 'destination_port'
+SHP0000743,batch_002,time_travel,actual_arrival precedes departure_date
+SHP0000746,batch_002,malformed_date,departure_date sent in MM/DD/YYYY instead of ISO format
+SHP0000753,batch_002,transit_outlier,transit time exceeds 120 days (likely bad timestamp)
+SHP0000761,batch_002,time_travel,actual_arrival precedes departure_date
+SHP0000770,batch_002,malformed_date,departure_date sent in MM/DD/YYYY instead of ISO format
+SHP0000785,batch_002,null_critical_field,blanked required field 'departure_date'
+SHP0000807,batch_002,malformed_date,departure_date sent in MM/DD/YYYY instead of ISO format
+SHP0000809,batch_002,transit_outlier,transit time exceeds 120 days (likely bad timestamp)
+SHP0000846,batch_002,bad_port_code,'destination_port' set to unresolvable port code ZZUNK
+SHP0000856,batch_002,null_critical_field,blanked required field 'carrier'
+SHP0000857,batch_002,bad_port_code,'origin_port' set to unresolvable port code ZZUNK
+SHP0000869,batch_002,time_travel,actual_arrival precedes departure_date
+SHP0000877,batch_002,transit_outlier,transit time exceeds 120 days (likely bad timestamp)
+SHP0000881,batch_002,transit_outlier,transit time exceeds 120 days (likely bad timestamp)
+SHP0000883,batch_002,malformed_date,departure_date sent in MM/DD/YYYY instead of ISO format
+SHP0000890,batch_002,null_critical_field,blanked required field 'destination_port'
+SHP0000900,batch_002,null_critical_field,blanked required field 'destination_port'
+SHP0000913,batch_002,transit_outlier,transit time exceeds 120 days (likely bad timestamp)
+SHP0000916,batch_002,null_critical_field,blanked required field 'departure_date'
+SHP0000922,batch_002,malformed_date,departure_date sent in MM/DD/YYYY instead of ISO format
+SHP0000943,batch_002,null_critical_field,blanked required field 'destination_port'
+SHP0000947,batch_002,null_critical_field,blanked required field 'carrier'
+SHP0000948,batch_002,null_critical_field,blanked required field 'destination_port'
+SHP0000953,batch_002,transit_outlier,transit time exceeds 120 days (likely bad timestamp)
+SHP0000954,batch_002,bad_port_code,'destination_port' set to unresolvable port code ZZUNK
+SHP0000965,batch_002,time_travel,actual_arrival precedes departure_date
+SHP0000976,batch_002,transit_outlier,transit time exceeds 120 days (likely bad timestamp)
+SHP0000977,batch_002,time_travel,actual_arrival precedes departure_date
+SHP0000566,batch_002,duplicate_row,duplicate shipment_id within batch
+SHP0000838,batch_002,duplicate_row,duplicate shipment_id within batch
+SHP0000595,batch_002,duplicate_row,duplicate shipment_id within batch
+SHP0000985,batch_002,duplicate_row,duplicate shipment_id within batch
+SHP0000547,batch_002,duplicate_row,duplicate shipment_id within batch
+SHP0000977,batch_002,duplicate_row,duplicate shipment_id within batch
+SHP0000945,batch_002,duplicate_row,duplicate shipment_id within batch
+SHP0000535,batch_002,duplicate_row,duplicate shipment_id within batch
+SHP0000976,batch_002,duplicate_row,duplicate shipment_id within batch
+SHP0000868,batch_002,duplicate_row,duplicate shipment_id within batch
+SHP0001007,batch_003,bad_port_code,'destination_port' set to unresolvable port code ZZUNK
+SHP0001014,batch_003,time_travel,actual_arrival precedes departure_date
+SHP0001024,batch_003,time_travel,actual_arrival precedes departure_date
+SHP0001034,batch_003,time_travel,actual_arrival precedes departure_date
+SHP0001043,batch_003,time_travel,actual_arrival precedes departure_date
+SHP0001053,batch_003,malformed_date,departure_date sent in MM/DD/YYYY instead of ISO format
+SHP0001072,batch_003,time_travel,actual_arrival precedes departure_date
+SHP0001078,batch_003,null_critical_field,blanked required field 'departure_date'
+SHP0001085,batch_003,null_critical_field,blanked required field 'destination_port'
+SHP0001101,batch_003,null_critical_field,blanked required field 'carrier'
+SHP0001115,batch_003,null_critical_field,blanked required field 'carrier'
+SHP0001132,batch_003,transit_outlier,transit time exceeds 120 days (likely bad timestamp)
+SHP0001139,batch_003,time_travel,actual_arrival precedes departure_date
+SHP0001143,batch_003,time_travel,actual_arrival precedes departure_date
+SHP0001155,batch_003,malformed_date,departure_date sent in MM/DD/YYYY instead of ISO format
+SHP0001163,batch_003,null_critical_field,blanked required field 'carrier'
+SHP0001185,batch_003,time_travel,actual_arrival precedes departure_date
+SHP0001196,batch_003,malformed_date,departure_date sent in MM/DD/YYYY instead of ISO format
+SHP0001198,batch_003,transit_outlier,transit time exceeds 120 days (likely bad timestamp)
+SHP0001229,batch_003,time_travel,actual_arrival precedes departure_date
+SHP0001235,batch_003,malformed_date,departure_date sent in MM/DD/YYYY instead of ISO format
+SHP0001248,batch_003,null_critical_field,blanked required field 'carrier'
+SHP0001268,batch_003,null_critical_field,blanked required field 'departure_date'
+SHP0001271,batch_003,malformed_date,departure_date sent in MM/DD/YYYY instead of ISO format
+SHP0001299,batch_003,time_travel,actual_arrival precedes departure_date
+SHP0001318,batch_003,bad_port_code,'origin_port' set to unresolvable port code ZZUNK
+SHP0001320,batch_003,time_travel,actual_arrival precedes departure_date
+SHP0001322,batch_003,bad_port_code,'destination_port' set to unresolvable port code ZZUNK
+SHP0001325,batch_003,transit_outlier,transit time exceeds 120 days (likely bad timestamp)
+SHP0001331,batch_003,time_travel,actual_arrival precedes departure_date
+SHP0001333,batch_003,null_critical_field,blanked required field 'carrier'
+SHP0001344,batch_003,null_critical_field,blanked required field 'destination_port'
+SHP0001357,batch_003,bad_port_code,'destination_port' set to unresolvable port code ZZUNK
+SHP0001360,batch_003,malformed_date,departure_date sent in MM/DD/YYYY instead of ISO format
+SHP0001367,batch_003,null_critical_field,blanked required field 'destination_port'
+SHP0001368,batch_003,malformed_date,departure_date sent in MM/DD/YYYY instead of ISO format
+SHP0001373,batch_003,transit_outlier,transit time exceeds 120 days (likely bad timestamp)
+SHP0001391,batch_003,malformed_date,departure_date sent in MM/DD/YYYY instead of ISO format
+SHP0001410,batch_003,bad_port_code,'destination_port' set to unresolvable port code ZZUNK
+SHP0001415,batch_003,bad_port_code,'destination_port' set to unresolvable port code ZZUNK
+SHP0001424,batch_003,bad_port_code,'origin_port' set to unresolvable port code ZZUNK
+SHP0001428,batch_003,bad_port_code,'destination_port' set to unresolvable port code ZZUNK
+SHP0001438,batch_003,malformed_date,departure_date sent in MM/DD/YYYY instead of ISO format
+SHP0001452,batch_003,transit_outlier,transit time exceeds 120 days (likely bad timestamp)
+SHP0001465,batch_003,bad_port_code,'origin_port' set to unresolvable port code ZZUNK
+SHP0001483,batch_003,bad_port_code,'origin_port' set to unresolvable port code ZZUNK
+SHP0001495,batch_003,bad_port_code,'origin_port' set to unresolvable port code ZZUNK
+SHP0001499,batch_003,transit_outlier,transit time exceeds 120 days (likely bad timestamp)
+SHP0001347,batch_003,duplicate_row,duplicate shipment_id within batch
+SHP0001012,batch_003,duplicate_row,duplicate shipment_id within batch
+SHP0001206,batch_003,duplicate_row,duplicate shipment_id within batch
+SHP0001054,batch_003,duplicate_row,duplicate shipment_id within batch
+SHP0001235,batch_003,duplicate_row,duplicate shipment_id within batch
+SHP0001396,batch_003,duplicate_row,duplicate shipment_id within batch
+SHP0001311,batch_003,duplicate_row,duplicate shipment_id within batch
+SHP0001020,batch_003,duplicate_row,duplicate shipment_id within batch
+SHP0001222,batch_003,duplicate_row,duplicate shipment_id within batch
+SHP0001330,batch_003,duplicate_row,duplicate shipment_id within batch
+SHP0001510,batch_004,transit_outlier,transit time exceeds 120 days (likely bad timestamp)
+SHP0001514,batch_004,time_travel,actual_arrival precedes departure_date
+SHP0001535,batch_004,null_critical_field,blanked required field 'carrier'
+SHP0001544,batch_004,time_travel,actual_arrival precedes departure_date
+SHP0001546,batch_004,bad_port_code,'origin_port' set to unresolvable port code ZZUNK
+SHP0001547,batch_004,malformed_date,departure_date sent in MM/DD/YYYY instead of ISO format
+SHP0001549,batch_004,malformed_date,departure_date sent in MM/DD/YYYY instead of ISO format
+SHP0001559,batch_004,malformed_date,departure_date sent in MM/DD/YYYY instead of ISO format
+SHP0001577,batch_004,bad_port_code,'destination_port' set to unresolvable port code ZZUNK
+SHP0001593,batch_004,bad_port_code,'destination_port' set to unresolvable port code ZZUNK
+SHP0001597,batch_004,null_critical_field,blanked required field 'departure_date'
+SHP0001598,batch_004,transit_outlier,transit time exceeds 120 days (likely bad timestamp)
+SHP0001612,batch_004,null_critical_field,blanked required field 'departure_date'
+SHP0001619,batch_004,bad_port_code,'origin_port' set to unresolvable port code ZZUNK
+SHP0001627,batch_004,malformed_date,departure_date sent in MM/DD/YYYY instead of ISO format
+SHP0001637,batch_004,time_travel,actual_arrival precedes departure_date
+SHP0001670,batch_004,time_travel,actual_arrival precedes departure_date
+SHP0001675,batch_004,bad_port_code,'origin_port' set to unresolvable port code ZZUNK
+SHP0001677,batch_004,malformed_date,departure_date sent in MM/DD/YYYY instead of ISO format
+SHP0001680,batch_004,bad_port_code,'origin_port' set to unresolvable port code ZZUNK
+SHP0001688,batch_004,transit_outlier,transit time exceeds 120 days (likely bad timestamp)
+SHP0001696,batch_004,bad_port_code,'destination_port' set to unresolvable port code ZZUNK
+SHP0001713,batch_004,null_critical_field,blanked required field 'destination_port'
+SHP0001721,batch_004,null_critical_field,blanked required field 'carrier'
+SHP0001723,batch_004,time_travel,actual_arrival precedes departure_date
+SHP0001730,batch_004,bad_port_code,'origin_port' set to unresolvable port code ZZUNK
+SHP0001740,batch_004,transit_outlier,transit time exceeds 120 days (likely bad timestamp)
+SHP0001750,batch_004,transit_outlier,transit time exceeds 120 days (likely bad timestamp)
+SHP0001765,batch_004,transit_outlier,transit time exceeds 120 days (likely bad timestamp)
+SHP0001794,batch_004,time_travel,actual_arrival precedes departure_date
+SHP0001795,batch_004,transit_outlier,transit time exceeds 120 days (likely bad timestamp)
+SHP0001801,batch_004,bad_port_code,'origin_port' set to unresolvable port code ZZUNK
+SHP0001802,batch_004,transit_outlier,transit time exceeds 120 days (likely bad timestamp)
+SHP0001803,batch_004,null_critical_field,blanked required field 'departure_date'
+SHP0001817,batch_004,malformed_date,departure_date sent in MM/DD/YYYY instead of ISO format
+SHP0001830,batch_004,time_travel,actual_arrival precedes departure_date
+SHP0001837,batch_004,bad_port_code,'destination_port' set to unresolvable port code ZZUNK
+SHP0001862,batch_004,null_critical_field,blanked required field 'destination_port'
+SHP0001875,batch_004,null_critical_field,blanked required field 'departure_date'
+SHP0001883,batch_004,bad_port_code,'origin_port' set to unresolvable port code ZZUNK
+SHP0001889,batch_004,transit_outlier,transit time exceeds 120 days (likely bad timestamp)
+SHP0001901,batch_004,time_travel,actual_arrival precedes departure_date
+SHP0001923,batch_004,bad_port_code,'destination_port' set to unresolvable port code ZZUNK
+SHP0001929,batch_004,bad_port_code,'destination_port' set to unresolvable port code ZZUNK
+SHP0001956,batch_004,time_travel,actual_arrival precedes departure_date
+SHP0001963,batch_004,malformed_date,departure_date sent in MM/DD/YYYY instead of ISO format
+SHP0001969,batch_004,transit_outlier,transit time exceeds 120 days (likely bad timestamp)
+SHP0001976,batch_004,transit_outlier,transit time exceeds 120 days (likely bad timestamp)
+SHP0002000,batch_004,null_critical_field,blanked required field 'departure_date'
+SHP0001614,batch_004,duplicate_row,duplicate shipment_id within batch
+SHP0001757,batch_004,duplicate_row,duplicate shipment_id within batch
+SHP0001771,batch_004,duplicate_row,duplicate shipment_id within batch
+SHP0001929,batch_004,duplicate_row,duplicate shipment_id within batch
+SHP0001855,batch_004,duplicate_row,duplicate shipment_id within batch
+SHP0001878,batch_004,duplicate_row,duplicate shipment_id within batch
+SHP0001969,batch_004,duplicate_row,duplicate shipment_id within batch
+SHP0001815,batch_004,duplicate_row,duplicate shipment_id within batch
+SHP0001830,batch_004,duplicate_row,duplicate shipment_id within batch
+SHP0001948,batch_004,duplicate_row,duplicate shipment_id within batch
+SHP0002004,batch_005,bad_port_code,'destination_port' set to unresolvable port code ZZUNK
+SHP0002010,batch_005,transit_outlier,transit time exceeds 120 days (likely bad timestamp)
+SHP0002035,batch_005,null_critical_field,blanked required field 'departure_date'
+SHP0002064,batch_005,null_critical_field,blanked required field 'departure_date'
+SHP0002084,batch_005,malformed_date,departure_date sent in MM/DD/YYYY instead of ISO format
+SHP0002094,batch_005,null_critical_field,blanked required field 'destination_port'
+SHP0002144,batch_005,bad_port_code,'origin_port' set to unresolvable port code ZZUNK
+SHP0002146,batch_005,null_critical_field,blanked required field 'departure_date'
+SHP0002161,batch_005,transit_outlier,transit time exceeds 120 days (likely bad timestamp)
+SHP0002169,batch_005,null_critical_field,blanked required field 'destination_port'
+SHP0002170,batch_005,time_travel,actual_arrival precedes departure_date
+SHP0002176,batch_005,malformed_date,departure_date sent in MM/DD/YYYY instead of ISO format
+SHP0002179,batch_005,time_travel,actual_arrival precedes departure_date
+SHP0002203,batch_005,null_critical_field,blanked required field 'destination_port'
+SHP0002238,batch_005,time_travel,actual_arrival precedes departure_date
+SHP0002239,batch_005,null_critical_field,blanked required field 'departure_date'
+SHP0002249,batch_005,time_travel,actual_arrival precedes departure_date
+SHP0002266,batch_005,null_critical_field,blanked required field 'destination_port'
+SHP0002275,batch_005,transit_outlier,transit time exceeds 120 days (likely bad timestamp)
+SHP0002295,batch_005,bad_port_code,'origin_port' set to unresolvable port code ZZUNK
+SHP0002307,batch_005,malformed_date,departure_date sent in MM/DD/YYYY instead of ISO format
+SHP0002319,batch_005,transit_outlier,transit time exceeds 120 days (likely bad timestamp)
+SHP0002325,batch_005,null_critical_field,blanked required field 'carrier'
+SHP0002326,batch_005,bad_port_code,'destination_port' set to unresolvable port code ZZUNK
+SHP0002331,batch_005,null_critical_field,blanked required field 'destination_port'
+SHP0002332,batch_005,bad_port_code,'origin_port' set to unresolvable port code ZZUNK
+SHP0002383,batch_005,malformed_date,departure_date sent in MM/DD/YYYY instead of ISO format
+SHP0002389,batch_005,time_travel,actual_arrival precedes departure_date
+SHP0002479,batch_005,malformed_date,departure_date sent in MM/DD/YYYY instead of ISO format
+SHP0002491,batch_005,transit_outlier,transit time exceeds 120 days (likely bad timestamp)
+SHP0002329,batch_005,duplicate_row,duplicate shipment_id within batch
+SHP0002289,batch_005,duplicate_row,duplicate shipment_id within batch
+SHP0002316,batch_005,duplicate_row,duplicate shipment_id within batch
+SHP0002304,batch_005,duplicate_row,duplicate shipment_id within batch
+SHP0002080,batch_005,duplicate_row,duplicate shipment_id within batch
+SHP0002238,batch_005,duplicate_row,duplicate shipment_id within batch
+SHP0002173,batch_005,duplicate_row,duplicate shipment_id within batch
+SHP0002088,batch_005,duplicate_row,duplicate shipment_id within batch
+SHP0002111,batch_005,duplicate_row,duplicate shipment_id within batch
+SHP0002225,batch_005,duplicate_row,duplicate shipment_id within batch
+SHP0002505,batch_006,transit_outlier,transit time exceeds 120 days (likely bad timestamp)
+SHP0002510,batch_006,null_critical_field,blanked required field 'destination_port'
+SHP0002533,batch_006,transit_outlier,transit time exceeds 120 days (likely bad timestamp)
+SHP0002551,batch_006,bad_port_code,'origin_port' set to unresolvable port code ZZUNK
+SHP0002560,batch_006,bad_port_code,'destination_port' set to unresolvable port code ZZUNK
+SHP0002568,batch_006,malformed_date,departure_date sent in MM/DD/YYYY instead of ISO format
+SHP0002598,batch_006,transit_outlier,transit time exceeds 120 days (likely bad timestamp)
+SHP0002601,batch_006,malformed_date,departure_date sent in MM/DD/YYYY instead of ISO format
+SHP0002617,batch_006,malformed_date,departure_date sent in MM/DD/YYYY instead of ISO format
+SHP0002627,batch_006,null_critical_field,blanked required field 'departure_date'
+SHP0002633,batch_006,transit_outlier,transit time exceeds 120 days (likely bad timestamp)
+SHP0002634,batch_006,bad_port_code,'destination_port' set to unresolvable port code ZZUNK
+SHP0002653,batch_006,time_travel,actual_arrival precedes departure_date
+SHP0002679,batch_006,null_critical_field,blanked required field 'carrier'
+SHP0002731,batch_006,time_travel,actual_arrival precedes departure_date
+SHP0002732,batch_006,malformed_date,departure_date sent in MM/DD/YYYY instead of ISO format
+SHP0002739,batch_006,time_travel,actual_arrival precedes departure_date
+SHP0002765,batch_006,null_critical_field,blanked required field 'departure_date'
+SHP0002767,batch_006,bad_port_code,'destination_port' set to unresolvable port code ZZUNK
+SHP0002837,batch_006,transit_outlier,transit time exceeds 120 days (likely bad timestamp)
+SHP0002840,batch_006,transit_outlier,transit time exceeds 120 days (likely bad timestamp)
+SHP0002872,batch_006,time_travel,actual_arrival precedes departure_date
+SHP0002892,batch_006,bad_port_code,'origin_port' set to unresolvable port code ZZUNK
+SHP0002899,batch_006,transit_outlier,transit time exceeds 120 days (likely bad timestamp)
+SHP0002901,batch_006,transit_outlier,transit time exceeds 120 days (likely bad timestamp)
+SHP0002919,batch_006,bad_port_code,'origin_port' set to unresolvable port code ZZUNK
+SHP0002929,batch_006,bad_port_code,'destination_port' set to unresolvable port code ZZUNK
+SHP0002951,batch_006,malformed_date,departure_date sent in MM/DD/YYYY instead of ISO format
+SHP0002957,batch_006,bad_port_code,'origin_port' set to unresolvable port code ZZUNK
+SHP0002987,batch_006,time_travel,actual_arrival precedes departure_date
+SHP0002988,batch_006,time_travel,actual_arrival precedes departure_date
+SHP0002995,batch_006,malformed_date,departure_date sent in MM/DD/YYYY instead of ISO format
+SHP0002509,batch_006,duplicate_row,duplicate shipment_id within batch
+SHP0002732,batch_006,duplicate_row,duplicate shipment_id within batch
+SHP0002650,batch_006,duplicate_row,duplicate shipment_id within batch
+SHP0002972,batch_006,duplicate_row,duplicate shipment_id within batch
+SHP0002778,batch_006,duplicate_row,duplicate shipment_id within batch
+SHP0002869,batch_006,duplicate_row,duplicate shipment_id within batch
+SHP0002515,batch_006,duplicate_row,duplicate shipment_id within batch
+SHP0002577,batch_006,duplicate_row,duplicate shipment_id within batch
+SHP0002734,batch_006,duplicate_row,duplicate shipment_id within batch
+SHP0002807,batch_006,duplicate_row,duplicate shipment_id within batch

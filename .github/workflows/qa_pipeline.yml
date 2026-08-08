@@ -1,0 +1,43 @@
+name: shipment-qa-pipeline
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  schedule:
+    # simulate a daily data-quality check, the way it would run in production
+    - cron: "0 6 * * *"
+  workflow_dispatch: {}
+
+jobs:
+  test-and-run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run unit tests
+        run: pytest tests/ -v
+
+      - name: Generate synthetic data
+        run: python src/generate_data.py --batches 6 --rows-per-batch 500
+
+      - name: Run full pipeline (ingest -> QA checks -> report)
+        run: python src/run_pipeline.py
+
+      - name: Validate checks against ground truth
+        run: python src/validate_checks.py
+
+      - name: Upload QA report
+        uses: actions/upload-artifact@v4
+        with:
+          name: qa-report
+          path: reports/qa_report_latest.html

@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Shipment Data QA Report</title>
+<style>
+  body { font-family: -apple-system, Helvetica, Arial, sans-serif; max-width: 900px; margin: 40px auto; color: #1a1a1a; }
+  h1 { font-size: 22px; }
+  h2 { font-size: 16px; margin-top: 32px; border-bottom: 1px solid #ddd; padding-bottom: 4px; }
+  .summary { display: flex; gap: 24px; margin: 16px 0 24px; }
+  .stat { background: #f5f5f7; padding: 12px 20px; border-radius: 8px; }
+  .stat .n { font-size: 24px; font-weight: 600; }
+  .stat .l { font-size: 12px; color: #666; }
+  table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  th, td { text-align: left; padding: 6px 10px; border-bottom: 1px solid #eee; }
+  th { background: #fafafa; }
+  .sev-high { color: #b3261e; font-weight: 600; }
+  .sev-medium { color: #a35d00; }
+  .sev-low { color: #777; }
+  .muted { color: #888; font-size: 12px; }
+</style>
+</head>
+<body>
+  <h1>Shipment Data QA Report</h1>
+  <p class="muted">Generated 2026-08-09T00:10:37 &middot; run_id 1 &middot; batch: full_dataset</p>
+
+  <div class="summary">
+    <div class="stat"><div class="n">3060</div><div class="l">rows ingested</div></div>
+    <div class="stat"><div class="n">822</div><div class="l">violations found</div></div>
+    <div class="stat"><div class="n">26.9%</div><div class="l">of rows flagged</div></div>
+  </div>
+
+  <h2>Violations by check</h2>
+  <table>
+    <tr><th>Check</th><th>Severity</th><th>Count</th></tr>
+    <tr><td>schema_drift_extra_columns</td><td class="sev-low">low</td><td>510</td></tr>
+<tr><td>duplicate_shipment_id</td><td class="sev-high">high</td><td>60</td></tr>
+<tr><td>unresolvable_port_code</td><td class="sev-medium">medium</td><td>60</td></tr>
+<tr><td>arrival_before_departure</td><td class="sev-high">high</td><td>51</td></tr>
+<tr><td>null_critical_field</td><td class="sev-high">high</td><td>51</td></tr>
+<tr><td>transit_time_outlier</td><td class="sev-medium">medium</td><td>48</td></tr>
+<tr><td>malformed_date_format</td><td class="sev-medium">medium</td><td>42</td></tr>
+  </table>
+
+  <h2>Sample flagged rows (up to 25 per check)</h2>
+  <h3 style="font-size:14px;margin-top:20px;">schema_drift_extra_columns <span class="sev-low">[low]</span> (510 total)</h3><table><tr><th>shipment_id</th><th>detail</th></tr><tr><td>SHP0002501</td><td>row carries unexpected columns not in known schema: {"temp_sensor_c": "9.9"}</td></tr>
+<tr><td>SHP0002502</td><td>row carries unexpected columns not in known schema: {"temp_sensor_c": "16.4"}</td></tr>
+<tr><td>SHP0002503</td><td>row carries unexpected columns not in known schema: {"temp_sensor_c": "-1.0"}</td></tr>
+<tr><td>SHP0002504</td><td>row carries unexpected columns not in known schema: {"temp_sensor_c": "23.9"}</td></tr>
+<tr><td>SHP0002505</td><td>row carries unexpected columns not in known schema: {"temp_sensor_c": "9.9"}</td></tr>
+<tr><td>SHP0002506</td><td>row carries unexpected columns not in known schema: {"temp_sensor_c": "-4.6"}</td></tr>
+<tr><td>SHP0002507</td><td>row carries unexpected columns not in known schema: {"temp_sensor_c": "19.7"}</td></tr>
+<tr><td>SHP0002508</td><td>row carries unexpected columns not in known schema: {"temp_sensor_c": "21.9"}</td></tr>
+<tr><td>SHP0002509</td><td>row carries unexpected columns not in known schema: {"temp_sensor_c": "7.8"}</td></tr>
+<tr><td>SHP0002510</td><td>row carries unexpected columns not in known schema: {"temp_sensor_c": "18.7"}</td></tr>
+<tr><td>SHP0002511</td><td>row carries unexpected columns not in known schema: {"temp_sensor_c": "12.5"}</td></tr>
+<tr><td>SHP0002512</td><td>row carries unexpected columns not in known schema: {"temp_sensor_c": "6.9"}</td></tr>
+<tr><td>SHP0002513</td><td>row carries unexpected columns not in known schema: {"temp_sensor_c": "6.2"}</td></tr>
+<tr><td>SHP0002514</td><td>row carries unexpected columns not in known schema: {"temp_sensor_c": "18.5"}</td></tr>
+<tr><td>SHP0002515</td><td>row carries unexpected columns not in known schema: {"temp_sensor_c": "-0.4"}</td></tr>
+<tr><td>SHP0002516</td><td>row carries unexpected columns not in known schema: {"temp_sensor_c": "9.3"}</td></tr>
+<tr><td>SHP0002517</td><td>row carries unexpected columns not in known schema: {"temp_sensor_c": "21.2"}</td></tr>
+<tr><td>SHP0002518</td><td>row carries unexpected columns not in known schema: {"temp_sensor_c": "14.6"}</td></tr>
+<tr><td>SHP0002519</td><td>row carries unexpected columns not in known schema: {"temp_sensor_c": "4.4"}</td></tr>
+<tr><td>SHP0002520</td><td>row carries unexpected columns not in known schema: {"temp_sensor_c": "12.5"}</td></tr>
+<tr><td>SHP0002521</td><td>row carries unexpected columns not in known schema: {"temp_sensor_c": "15.8"}</td></tr>
+<tr><td>SHP0002522</td><td>row carries unexpected columns not in known schema: {"temp_sensor_c": "11.1"}</td></tr>
+<tr><td>SHP0002523</td><td>row carries unexpected columns not in known schema: {"temp_sensor_c": "0.9"}</td></tr>
+<tr><td>SHP0002524</td><td>row carries unexpected columns not in known schema: {"temp_sensor_c": "11.6"}</td></tr>
+<tr><td>SHP0002525</td><td>row carries unexpected columns not in known schema: {"temp_sensor_c": "11.9"}</td></tr></table>
+<h3 style="font-size:14px;margin-top:20px;">duplicate_shipment_id <span class="sev-high">[high]</span> (60 total)</h3><table><tr><th>shipment_id</th><th>detail</th></tr><tr><td>SHP0000003</td><td>shipment_id appears 2 times</td></tr>
+<tr><td>SHP0000017</td><td>shipment_id appears 2 times</td></tr>
+<tr><td>SHP0000061</td><td>shipment_id appears 2 times</td></tr>
+<tr><td>SHP0000176</td><td>shipment_id appears 2 times</td></tr>
+<tr><td>SHP0000178</td><td>shipment_id appears 2 times</td></tr>
+<tr><td>SHP0000248</td><td>shipment_id appears 2 times</td></tr>
+<tr><td>SHP0000280</td><td>shipment_id appears 2 times</td></tr>
+<tr><td>SHP0000308</td><td>shipment_id appears 2 times</td></tr>
+<tr><td>SHP0000315</td><td>shipment_id appears 2 times</td></tr>
+<tr><td>SHP0000500</td><td>shipment_id appears 2 times</td></tr>
+<tr><td>SHP0000535</td><td>shipment_id appears 2 times</td></tr>
+<tr><td>SHP0000547</td><td>shipment_id appears 2 times</td></tr>
+<tr><td>SHP0000566</td><td>shipment_id appears 2 times</td></tr>
+<tr><td>SHP0000595</td><td>shipment_id appears 2 times</td></tr>
+<tr><td>SHP0000838</td><td>shipment_id appears 2 times</td></tr>
+<tr><td>SHP0000868</td><td>shipment_id appears 2 times</td></tr>
+<tr><td>SHP0000945</td><td>shipment_id appears 2 times</td></tr>
+<tr><td>SHP0000976</td><td>shipment_id appears 2 times</td></tr>
+<tr><td>SHP0000977</td><td>shipment_id appears 2 times</td></tr>
+<tr><td>SHP0000985</td><td>shipment_id appears 2 times</td></tr>
+<tr><td>SHP0001012</td><td>shipment_id appears 2 times</td></tr>
+<tr><td>SHP0001020</td><td>shipment_id appears 2 times</td></tr>
+<tr><td>SHP0001054</td><td>shipment_id appears 2 times</td></tr>
+<tr><td>SHP0001206</td><td>shipment_id appears 2 times</td></tr>
+<tr><td>SHP0001222</td><td>shipment_id appears 2 times</td></tr></table>
+<h3 style="font-size:14px;margin-top:20px;">unresolvable_port_code <span class="sev-medium">[medium]</span> (60 total)</h3><table><tr><th>shipment_id</th><th>detail</th></tr><tr><td>SHP0000003</td><td>origin_port or destination_port not found in ports lookup: ZZUNK -> DEHAM</td></tr>
+<tr><td>SHP0000170</td><td>origin_port or destination_port not found in ports lookup: ZZUNK -> CNSHA</td></tr>
+<tr><td>SHP0000211</td><td>origin_port or destination_port not found in ports lookup: KRPUS -> ZZUNK</td></tr>
+<tr><td>SHP0000264</td><td>origin_port or destination_port not found in ports lookup: USNYC -> ZZUNK</td></tr>
+<tr><td>SHP0000327</td><td>origin_port or destination_port not found in ports lookup: INNSA -> ZZUNK</td></tr>
+<tr><td>SHP0000447</td><td>origin_port or destination_port not found in ports lookup: USLAX -> ZZUNK</td></tr>
+<tr><td>SHP0000470</td><td>origin_port or destination_port not found in ports lookup: INNSA -> ZZUNK</td></tr>
+<tr><td>SHP0000477</td><td>origin_port or destination_port not found in ports lookup: ZZUNK -> SGSIN</td></tr>
+<tr><td>SHP0000484</td><td>origin_port or destination_port not found in ports lookup: NLRTM -> ZZUNK</td></tr>
+<tr><td>SHP0000003</td><td>origin_port or destination_port not found in ports lookup: ZZUNK -> DEHAM</td></tr>
+<tr><td>SHP0000537</td><td>origin_port or destination_port not found in ports lookup: USLAX -> ZZUNK</td></tr>
+<tr><td>SHP0000555</td><td>origin_port or destination_port not found in ports lookup: AEJEA -> ZZUNK</td></tr>
+<tr><td>SHP0000597</td><td>origin_port or destination_port not found in ports lookup: ZZUNK -> KRPUS</td></tr>
+<tr><td>SHP0000624</td><td>origin_port or destination_port not found in ports lookup: INNSA -> ZZUNK</td></tr>
+<tr><td>SHP0000650</td><td>origin_port or destination_port not found in ports lookup: MYPKG -> ZZUNK</td></tr>
+<tr><td>SHP0000662</td><td>origin_port or destination_port not found in ports lookup: NLRTM -> ZZUNK</td></tr>
+<tr><td>SHP0000696</td><td>origin_port or destination_port not found in ports lookup: DEHAM -> ZZUNK</td></tr>
+<tr><td>SHP0000701</td><td>origin_port or destination_port not found in ports lookup: ZZUNK -> AEJEA</td></tr>
+<tr><td>SHP0000726</td><td>origin_port or destination_port not found in ports lookup: ZZUNK -> CNSHA</td></tr>
+<tr><td>SHP0000846</td><td>origin_port or destination_port not found in ports lookup: USLAX -> ZZUNK</td></tr>
+<tr><td>SHP0000857</td><td>origin_port or destination_port not found in ports lookup: ZZUNK -> AEJEA</td></tr>
+<tr><td>SHP0000954</td><td>origin_port or destination_port not found in ports lookup: AEJEA -> ZZUNK</td></tr>
+<tr><td>SHP0001007</td><td>origin_port or destination_port not found in ports lookup: INNSA -> ZZUNK</td></tr>
+<tr><td>SHP0001318</td><td>origin_port or destination_port not found in ports lookup: ZZUNK -> KRPUS</td></tr>
+<tr><td>SHP0001322</td><td>origin_port or destination_port not found in ports lookup: MYPKG -> ZZUNK</td></tr></table>
+<h3 style="font-size:14px;margin-top:20px;">arrival_before_departure <span class="sev-high">[high]</span> (51 total)</h3><table><tr><th>shipment_id</th><th>detail</th></tr><tr><td>SHP0000012</td><td>actual_arrival (2026-02-11) is before departure_date (2026-02-12)</td></tr>
+<tr><td>SHP0000054</td><td>actual_arrival (2026-04-20) is before departure_date (2026-04-24)</td></tr>
+<tr><td>SHP0000060</td><td>actual_arrival (2026-05-27) is before departure_date (2026-05-28)</td></tr>
+<tr><td>SHP0000138</td><td>actual_arrival (2026-01-20) is before departure_date (2026-01-22)</td></tr>
+<tr><td>SHP0000375</td><td>actual_arrival (2026-05-09) is before departure_date (2026-05-14)</td></tr>
+<tr><td>SHP0000448</td><td>actual_arrival (2026-05-31) is before departure_date (2026-06-04)</td></tr>
+<tr><td>SHP0000505</td><td>actual_arrival (2026-05-28) is before departure_date (2026-06-04)</td></tr>
+<tr><td>SHP0000595</td><td>actual_arrival (2026-03-04) is before departure_date (2026-03-05)</td></tr>
+<tr><td>SHP0000598</td><td>actual_arrival (2026-03-06) is before departure_date (2026-03-12)</td></tr>
+<tr><td>SHP0000711</td><td>actual_arrival (2026-06-16) is before departure_date (2026-06-25)</td></tr>
+<tr><td>SHP0000743</td><td>actual_arrival (2026-02-06) is before departure_date (2026-02-07)</td></tr>
+<tr><td>SHP0000761</td><td>actual_arrival (2026-01-04) is before departure_date (2026-01-10)</td></tr>
+<tr><td>SHP0000869</td><td>actual_arrival (2026-05-25) is before departure_date (2026-05-31)</td></tr>
+<tr><td>SHP0000965</td><td>actual_arrival (2026-02-04) is before departure_date (2026-02-11)</td></tr>
+<tr><td>SHP0000977</td><td>actual_arrival (2026-05-22) is before departure_date (2026-06-01)</td></tr>
+<tr><td>SHP0000595</td><td>actual_arrival (2026-03-04) is before departure_date (2026-03-05)</td></tr>
+<tr><td>SHP0000977</td><td>actual_arrival (2026-05-22) is before departure_date (2026-06-01)</td></tr>
+<tr><td>SHP0001014</td><td>actual_arrival (2026-03-04) is before departure_date (2026-03-05)</td></tr>
+<tr><td>SHP0001024</td><td>actual_arrival (2026-02-15) is before departure_date (2026-02-17)</td></tr>
+<tr><td>SHP0001034</td><td>actual_arrival (2026-06-12) is before departure_date (2026-06-22)</td></tr>
+<tr><td>SHP0001043</td><td>actual_arrival (2026-02-06) is before departure_date (2026-02-08)</td></tr>
+<tr><td>SHP0001072</td><td>actual_arrival (2026-07-03) is before departure_date (2026-07-06)</td></tr>
+<tr><td>SHP0001139</td><td>actual_arrival (2026-01-09) is before departure_date (2026-01-12)</td></tr>
+<tr><td>SHP0001143</td><td>actual_arrival (2026-04-11) is before departure_date (2026-04-15)</td></tr>
+<tr><td>SHP0001185</td><td>actual_arrival (2026-03-12) is before departure_date (2026-03-14)</td></tr></table>
+<h3 style="font-size:14px;margin-top:20px;">null_critical_field <span class="sev-high">[high]</span> (51 total)</h3><table><tr><th>shipment_id</th><th>detail</th></tr><tr><td>SHP0000269</td><td>missing required field: departure_date </td></tr>
+<tr><td>SHP0000298</td><td>missing required field: destination_port </td></tr>
+<tr><td>SHP0000420</td><td>missing required field: departure_date </td></tr>
+<tr><td>SHP0000426</td><td>missing required field: carrier </td></tr>
+<tr><td>SHP0000507</td><td>missing required field: carrier </td></tr>
+<tr><td>SHP0000630</td><td>missing required field: destination_port </td></tr>
+<tr><td>SHP0000666</td><td>missing required field: carrier </td></tr>
+<tr><td>SHP0000702</td><td>missing required field: departure_date </td></tr>
+<tr><td>SHP0000725</td><td>missing required field: destination_port </td></tr>
+<tr><td>SHP0000732</td><td>missing required field: destination_port </td></tr>
+<tr><td>SHP0000785</td><td>missing required field: departure_date </td></tr>
+<tr><td>SHP0000856</td><td>missing required field: carrier </td></tr>
+<tr><td>SHP0000890</td><td>missing required field: destination_port </td></tr>
+<tr><td>SHP0000900</td><td>missing required field: destination_port </td></tr>
+<tr><td>SHP0000916</td><td>missing required field: departure_date </td></tr>
+<tr><td>SHP0000943</td><td>missing required field: destination_port </td></tr>
+<tr><td>SHP0000947</td><td>missing required field: carrier </td></tr>
+<tr><td>SHP0000948</td><td>missing required field: destination_port </td></tr>
+<tr><td>SHP0001078</td><td>missing required field: departure_date </td></tr>
+<tr><td>SHP0001085</td><td>missing required field: destination_port </td></tr>
+<tr><td>SHP0001101</td><td>missing required field: carrier </td></tr>
+<tr><td>SHP0001115</td><td>missing required field: carrier </td></tr>
+<tr><td>SHP0001163</td><td>missing required field: carrier </td></tr>
+<tr><td>SHP0001248</td><td>missing required field: carrier </td></tr>
+<tr><td>SHP0001268</td><td>missing required field: departure_date </td></tr></table>
+<h3 style="font-size:14px;margin-top:20px;">transit_time_outlier <span class="sev-medium">[medium]</span> (48 total)</h3><table><tr><th>shipment_id</th><th>detail</th></tr><tr><td>SHP0000066</td><td>transit time is 281 days (>90)</td></tr>
+<tr><td>SHP0000104</td><td>transit time is 166 days (>90)</td></tr>
+<tr><td>SHP0000234</td><td>transit time is 242 days (>90)</td></tr>
+<tr><td>SHP0000278</td><td>transit time is 148 days (>90)</td></tr>
+<tr><td>SHP0000330</td><td>transit time is 292 days (>90)</td></tr>
+<tr><td>SHP0000412</td><td>transit time is 274 days (>90)</td></tr>
+<tr><td>SHP0000417</td><td>transit time is 171 days (>90)</td></tr>
+<tr><td>SHP0000538</td><td>transit time is 257 days (>90)</td></tr>
+<tr><td>SHP0000567</td><td>transit time is 220 days (>90)</td></tr>
+<tr><td>SHP0000753</td><td>transit time is 181 days (>90)</td></tr>
+<tr><td>SHP0000809</td><td>transit time is 232 days (>90)</td></tr>
+<tr><td>SHP0000877</td><td>transit time is 161 days (>90)</td></tr>
+<tr><td>SHP0000881</td><td>transit time is 185 days (>90)</td></tr>
+<tr><td>SHP0000913</td><td>transit time is 138 days (>90)</td></tr>
+<tr><td>SHP0000953</td><td>transit time is 263 days (>90)</td></tr>
+<tr><td>SHP0000976</td><td>transit time is 175 days (>90)</td></tr>
+<tr><td>SHP0000976</td><td>transit time is 175 days (>90)</td></tr>
+<tr><td>SHP0001132</td><td>transit time is 202 days (>90)</td></tr>
+<tr><td>SHP0001198</td><td>transit time is 155 days (>90)</td></tr>
+<tr><td>SHP0001325</td><td>transit time is 212 days (>90)</td></tr>
+<tr><td>SHP0001373</td><td>transit time is 215 days (>90)</td></tr>
+<tr><td>SHP0001452</td><td>transit time is 124 days (>90)</td></tr>
+<tr><td>SHP0001499</td><td>transit time is 129 days (>90)</td></tr>
+<tr><td>SHP0001510</td><td>transit time is 133 days (>90)</td></tr>
+<tr><td>SHP0001598</td><td>transit time is 246 days (>90)</td></tr></table>
+<h3 style="font-size:14px;margin-top:20px;">malformed_date_format <span class="sev-medium">[medium]</span> (42 total)</h3><table><tr><th>shipment_id</th><th>detail</th></tr><tr><td>SHP0000106</td><td>departure_date does not match expected YYYY-MM-DD format: 05/17/2026</td></tr>
+<tr><td>SHP0000244</td><td>departure_date does not match expected YYYY-MM-DD format: 01/26/2026</td></tr>
+<tr><td>SHP0000275</td><td>departure_date does not match expected YYYY-MM-DD format: 01/12/2026</td></tr>
+<tr><td>SHP0000362</td><td>departure_date does not match expected YYYY-MM-DD format: 01/05/2026</td></tr>
+<tr><td>SHP0000465</td><td>departure_date does not match expected YYYY-MM-DD format: 04/18/2026</td></tr>
+<tr><td>SHP0000534</td><td>departure_date does not match expected YYYY-MM-DD format: 02/23/2026</td></tr>
+<tr><td>SHP0000625</td><td>departure_date does not match expected YYYY-MM-DD format: 03/08/2026</td></tr>
+<tr><td>SHP0000655</td><td>departure_date does not match expected YYYY-MM-DD format: 02/05/2026</td></tr>
+<tr><td>SHP0000746</td><td>departure_date does not match expected YYYY-MM-DD format: 01/11/2026</td></tr>
+<tr><td>SHP0000770</td><td>departure_date does not match expected YYYY-MM-DD format: 01/05/2026</td></tr>
+<tr><td>SHP0000807</td><td>departure_date does not match expected YYYY-MM-DD format: 03/22/2026</td></tr>
+<tr><td>SHP0000883</td><td>departure_date does not match expected YYYY-MM-DD format: 04/23/2026</td></tr>
+<tr><td>SHP0000922</td><td>departure_date does not match expected YYYY-MM-DD format: 05/21/2026</td></tr>
+<tr><td>SHP0001053</td><td>departure_date does not match expected YYYY-MM-DD format: 07/18/2026</td></tr>
+<tr><td>SHP0001155</td><td>departure_date does not match expected YYYY-MM-DD format: 06/15/2026</td></tr>
+<tr><td>SHP0001196</td><td>departure_date does not match expected YYYY-MM-DD format: 04/15/2026</td></tr>
+<tr><td>SHP0001235</td><td>departure_date does not match expected YYYY-MM-DD format: 07/19/2026</td></tr>
+<tr><td>SHP0001271</td><td>departure_date does not match expected YYYY-MM-DD format: 07/19/2026</td></tr>
+<tr><td>SHP0001360</td><td>departure_date does not match expected YYYY-MM-DD format: 06/15/2026</td></tr>
+<tr><td>SHP0001368</td><td>departure_date does not match expected YYYY-MM-DD format: 01/22/2026</td></tr>
+<tr><td>SHP0001391</td><td>departure_date does not match expected YYYY-MM-DD format: 04/18/2026</td></tr>
+<tr><td>SHP0001438</td><td>departure_date does not match expected YYYY-MM-DD format: 04/29/2026</td></tr>
+<tr><td>SHP0001235</td><td>departure_date does not match expected YYYY-MM-DD format: 07/19/2026</td></tr>
+<tr><td>SHP0001547</td><td>departure_date does not match expected YYYY-MM-DD format: 05/10/2026</td></tr>
+<tr><td>SHP0001549</td><td>departure_date does not match expected YYYY-MM-DD format: 06/16/2026</td></tr></table>
+
+  <h2>Run history (anomaly rate over time)</h2>
+  <table>
+    <tr><th>Run</th><th>Ran at</th><th>Batch</th><th>Rows</th><th>Violations</th><th>Rate</th></tr>
+    <tr><td>1</td><td>2026-08-09T00:10:37</td><td>full_dataset</td><td>3060</td><td>822</td><td>26.9%</td></tr>
+  </table>
+</body>
+</html>
