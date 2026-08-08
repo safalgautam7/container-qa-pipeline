@@ -97,7 +97,7 @@ open reports/qa_report_latest.html
 and uploads the HTML report as a build artifact - a minimal version of what
 a scheduled production QA job would look like.
 
-## Design decisions worth calling out
+## Design decisions
 
 - **Ingestion never filters.** `shipments_raw` stores every row, including
   malformed ones, with unexpected columns captured as JSON rather than
